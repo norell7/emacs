@@ -1,9 +1,24 @@
 # Emacsを使うときのメモ
 
-- 設定ファイルは~/.emacsじゃなくて~/.emacs.d/init.elに書く
-- ウィンドウ関連の設定は~/.emacs.d/early-init.elに書く
-- init.elとearly-init.elは、GitHubのレポジトリのファイルへのシンボリックリンクにすると便利
-  - mklink <リンク元> <リンク先> 
-  - mklink ~/.emacs.d/init.el ~/Documents/GitHub/emacs/init.el
-  - mklink ~/.emacs.d/early-init.el ~/Documents/GitHub/emacs/early-init.el
-- 先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+## 環境変数
+
+環境変数のHOMEを設定しておく。
+例：HOME=C:\Users\admin
+
+## 設定ファイル
+
+設定は、%HOME%\.emacs.d\init.elに書く。
+ウィンドウ関連の設定は、%HOME%\.emacs.d\init.elに書く。
+
+## レポジトリから取得したファイルを使う設定
+
+init.elとearly-init.elを、GitHubのレポジトリのファイルへのシンボリックリンクにする。
+
+```batch
+mklink %HOME%\.emacs.d\init.el %HOME%\Documents\GitHub\emacs\init.el
+mklink %HOME%\.emacs.d\early-init.el %HOME%\Documents\GitHub\emacs\early-init.el
+```
+
+## 設定メモ
+
+Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
