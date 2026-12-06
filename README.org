@@ -13,10 +13,10 @@
 ** レポジトリから取得したファイルを使う設定
    init.elとearly-init.elをGitHubのレポジトリのファイルへのシンボリックリンクにする。
 
-   ```batch
+   #+BEGIN_SRC cmd
    mklink %HOME%\.emacs.d\init.el %HOME%\Documents\GitHub\emacs\init.el
    mklink %HOME%\.emacs.d\early-init.el %HOME%\Documents\GitHub\emacs\early-init.el
-   ```
+   #+END_SRC
 
 ** 設定メモ
    Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
